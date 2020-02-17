@@ -11,13 +11,13 @@
 
 2) "모뎀" 탭에서 COM 포트 값 확인
 
-![image](/uploads/34c20587f3e1f8fe42a850e323aab08b/image.png)
+![2](https://user-images.githubusercontent.com/59822619/74646970-2be0a480-51be-11ea-869c-dd99518e5e35.png)
 
 <br/>
 
 3) "진단" 탭에서 모뎀 쿼리 수행 후, 성공 여부 확인
 
-![image](/uploads/12828265ce21c6ecf4a1977d5deb4e34/image.png)
+![3](https://user-images.githubusercontent.com/59822619/74647009-3c911a80-51be-11ea-8c0d-1a3cea64ec1b.png)
 
 <br/>
 
