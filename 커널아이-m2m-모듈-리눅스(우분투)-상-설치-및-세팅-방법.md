@@ -1,7 +1,4 @@
 #### 1. 지그보드 USB 포트에 연결 후 상태 확인
-##### [참고] VMWare를 통해 연동할 경우, USB 케이블 연결 후 아래와 같이 장비가 인식되는 지 확인 필요
-
-![image](/uploads/a42b3e56430311f8fe8f69cc2a97e1f4/image.png)
 
 ##### 가) USB 인식 상태 확인(lsusb 명령 사용)
 * 아래와 같이 Vendor ID: 05c6, Device ID: 9025 인 Device가 확인되면 정상
